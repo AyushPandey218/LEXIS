@@ -25,7 +25,7 @@ A modern React word guessing game built with React + Vite, featuring a beautiful
 ## Project Structure
 
 ```
-word-game-react/
+LEXIS/
 ├── src/
 │   ├── components/
 │   │   ├── Keyboard.jsx          # On-screen keyboard component
@@ -59,7 +59,7 @@ word-game-react/
 
 1. Navigate to the project directory:
 ```bash
-cd word-game-react
+cd LEXIS
 ```
 
 2. Install dependencies:
@@ -90,141 +90,3 @@ npm run dev
    - Lose a game to reset your streak
    - Only one streak update per day allowed
 
-## Building for Production
-
-To create a production build:
-
-```bash
-npm run build
-```
-
-The optimized files will be in the `dist/` folder.
-
-## Deployment
-
-### Deploy to Vercel
-
-1. Install Vercel CLI:
-```bash
-npm install -g vercel
-```
-
-2. Deploy:
-```bash
-vercel
-```
-
-Or connect your GitHub repository to Vercel for automatic deployments.
-
-### Deploy to Netlify
-
-1. Install Netlify CLI:
-```bash
-npm install -g netlify-cli
-```
-
-2. Build and deploy:
-```bash
-npm run build
-netlify deploy --prod --dir=dist
-```
-
-Or drag and drop the `dist` folder to [Netlify Drop](https://app.netlify.com/drop).
-
-### Deploy to GitHub Pages
-
-1. Install gh-pages:
-```bash
-npm install --save-dev gh-pages
-```
-
-2. Add to `package.json`:
-```json
-{
-  "homepage": "https://yourusername.github.io/word-game-react",
-  "scripts": {
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
-  }
-}
-```
-
-3. Deploy:
-```bash
-npm run deploy
-```
-
-## Customization
-
-### Adding More Words
-
-Edit `src/utils/wordList.js` and add words to the `WORD_LIST` array:
-
-```javascript
-export const WORD_LIST = [
-  'CLOUD', 'PIXEL', 'STORM',
-  // Add your words here
-];
-```
-
-### Changing Colors
-
-Update the Tailwind config in `index.html`:
-
-```javascript
-tailwind.config = {
-  theme: {
-    extend: {
-      colors: {
-        "primary": "#00c2cc", // Change this
-        // ...
-      }
-    }
-  }
-}
-```
-
-### Modifying Game Rules
-
-Edit constants in `src/utils/gameLogic.js`:
-
-```javascript
-export const WORD_LENGTH = 5;    // Change word length
-export const MAX_ATTEMPTS = 6;   // Change max attempts
-```
-
-## Features Implemented
-
-- ✅ React + Vite setup
-- ✅ React Router for navigation
-- ✅ Landing page with difficulty selection
-- ✅ Main game arena with word grid
-- ✅ Virtual keyboard with color feedback
-- ✅ Physical keyboard support
-- ✅ Word validation and tile coloring
-- ✅ Victory screen with stats
-- ✅ Loss screen with correct word reveal
-- ✅ Streak tracking with localStorage
-- ✅ Timer functionality
-- ✅ Responsive design
-- ✅ Smooth animations and transitions
-
-## Browser Support
-
-- Chrome/Edge (latest)
-- Firefox (latest)
-- Safari (latest)
-- Mobile browsers
-
-## License
-
-MIT License - Feel free to use this project for learning or personal use.
-
-## Credits
-
-Original design inspiration from the HTML prototypes.
-Built with ❤️ using React and Vite.
-
----
-
-**Enjoy playing LEXIS!** 🎮✨
